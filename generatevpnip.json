@@ -1,0 +1,11 @@
+{
+  "success": true,
+  "message": "VPN IP pool generated",
+  "country": "Germany",
+  "ip_pool": [
+    "185.12.45.21",
+    "185.12.45.22",
+    "185.12.45.23",
+    "185.12.45.24"
+  ]
+}
